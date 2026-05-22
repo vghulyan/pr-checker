@@ -1,0 +1,30 @@
+{
+  "name": "pr",
+  "version": "0.1.0",
+  "description": "Cross-platform CLI to automate pull request creation: runs local checks, fills templates, pushes the branch, and opens the PR.",
+  "bin": {
+    "pr": "./bin/pr.js"
+  },
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node bin/pr.js",
+    "test": "node --test test/*.test.js",
+    "lint": "echo \"(no linter configured — add eslint if you want one)\" && exit 0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "pull-request",
+    "pr",
+    "github",
+    "gitlab",
+    "cli",
+    "automation",
+    "workflow"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
